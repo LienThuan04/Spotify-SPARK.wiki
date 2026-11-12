@@ -1,1 +1,1 @@
-<sub>This wiki mirrors the [`wiki/`](https://github.com/LienThuan04/Spotify-Profile-Github/tree/master/wiki) folder of the repository — edit pages there.</sub>
+<sub>This wiki mirrors [`wiki/Home.md`](https://github.com/LienThuan04/Spotify-Profile-Github/blob/master/wiki/Home.md) in the repository — edit it there.</sub>
